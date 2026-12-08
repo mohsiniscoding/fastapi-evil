@@ -9,7 +9,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/fastapi-evil.svg?color=red&label=pypi)](https://pypi.org/project/fastapi-evil/)
 [![Python](https://img.shields.io/pypi/pyversions/fastapi-evil.svg)](https://pypi.org/project/fastapi-evil/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-passing-brightgreen)](#)
+[![Tests](https://github.com/mohsiniscoding/fastapi-evil/actions/workflows/ci.yml/badge.svg)](https://github.com/mohsiniscoding/fastapi-evil/actions/workflows/ci.yml)
 
 </div>
 
